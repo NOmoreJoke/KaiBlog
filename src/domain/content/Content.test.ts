@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { InvariantViolation } from '../shared/DomainError.js';
+import { Slug } from '../shared/Slug.js';
 import { Content } from './Content.js';
 import { ContentId } from './ContentId.js';
 import { MediaRef } from './MediaRef.js';
-import { Slug } from './Slug.js';
 
 const ID = ContentId.of('11111111-1111-4111-8111-111111111111');
 const SLUG = Slug.of('hello-world');

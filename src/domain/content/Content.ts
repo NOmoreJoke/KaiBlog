@@ -1,9 +1,9 @@
 import { InvariantViolation } from '../shared/DomainError.js';
+import { type Slug } from '../shared/Slug.js';
 import { type ContentId } from './ContentId.js';
 import { type ContentStatus } from './ContentStatus.js';
 import { type ContentType } from './ContentType.js';
 import { type MediaRef } from './MediaRef.js';
-import { type Slug } from './Slug.js';
 
 const TITLE_MIN = 1;
 const TITLE_MAX = 200;

@@ -17,7 +17,6 @@ export {
   type MediaProvider,
   type MediaRefProps,
 } from './MediaRef.js';
-export { Slug } from './Slug.js';
 export {
   type ContentListFilter,
   type ContentRepository,

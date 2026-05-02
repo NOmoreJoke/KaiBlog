@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { InvariantViolation } from '../shared/DomainError.js';
+import { InvariantViolation } from './DomainError.js';
 import { Slug } from './Slug.js';
 
 describe('Slug', () => {
