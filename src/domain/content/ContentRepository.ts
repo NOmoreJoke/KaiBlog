@@ -1,8 +1,8 @@
+import { type Slug } from '../shared/Slug.js';
 import { type Content } from './Content.js';
 import { type ContentId } from './ContentId.js';
 import { type ContentStatus } from './ContentStatus.js';
 import { type ContentType } from './ContentType.js';
-import { type Slug } from './Slug.js';
 
 export interface ContentListFilter {
   type?: ContentType;

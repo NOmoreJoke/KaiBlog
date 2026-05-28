@@ -1,4 +1,4 @@
-import { InvariantViolation } from '../shared/DomainError.js';
+import { InvariantViolation } from './DomainError.js';
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MIN_LENGTH = 3;
