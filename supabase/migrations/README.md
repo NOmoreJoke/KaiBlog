@@ -1,6 +1,6 @@
 # Supabase Migrations
 
-按时间顺序命名的 SQL 迁移文件。首次迁移 `0001_init.sql` 将在 S3 落地
+按时间顺序命名的 SQL 迁移文件。首次迁移 `0001_init.sql` 已在 S3 落地
 （v0.1.0 = 骨架 + Content + Taxonomy；S2 已交付 Taxonomy 领域层），
 内容包含：
 

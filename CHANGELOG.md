@@ -21,6 +21,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   value object, slug-based lookups, and `CategoryRepository` /
   `TagRepository` ports. Vitest specs cover naming invariants, lifecycle
   stamps, and rehydrate guards.
+- S3: first Supabase persistence slice — `0001_init.sql` creates content,
+  taxonomy, podcast show, profile, and join tables with RLS policies; the
+  infrastructure layer now provides Supabase repositories for Content,
+  Category, and Tag with DB row mapping tests.
 
 ### Changed
 - `tsconfig.json` no longer excludes test files so ESLint and `tsc --noEmit`
@@ -29,5 +33,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   aggregate can reuse it without a forbidden cross-aggregate import.
 - Correct `supabase/migrations/README.md` roadmap: the first SQL migration
   lands in S3 alongside Supabase repositories, not in S2.
+- `env` now accepts optional Supabase settings without breaking local startup;
+  `getSupabaseAdminConfig()` fails fast only when a Supabase admin client is
+  actually requested.
 
 [Unreleased]: https://github.com/NOmoreJoke/KaiBlog/commits/main
