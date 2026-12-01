@@ -12,3 +12,5 @@
 - `podcast-sync/` — 订阅同步适配器（MCP / OPML）
 - `storage/` — 文件存储适配器
 - `config/` — 环境变量加载与校验（dotenv + zod）
+- `persistence/supabase/` — Supabase client、Content / Category / Tag repository
+  实现，以及 DB row ↔ domain aggregate 映射
