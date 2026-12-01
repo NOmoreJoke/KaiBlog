@@ -307,6 +307,24 @@ pnpm lint && pnpm typecheck && pnpm test && pnpm domain:check
 - ❌ 把失败的测试标记 `.skip`
 - ❌ 把报错文件删掉当没看见
 
+### 8.6 Codex 工作流约束
+
+Codex 任务默认走五段式：
+
+1. **Clarify / Plan**：先读本文件、`docs/intent.md`、相关代码和测试，列出影响层级、方案、验证命令与风险；审查/复核请求默认只读。
+2. **Isolate**：功能、修复、重构、依赖和本文件变更必须在符合第 3 节的分支内进行；一个 Codex thread 只处理一个任务边界。
+3. **Execute**：做最小安全改动，保持 DDD 依赖方向，不新增依赖、不扩 scope，除非 PR 明确说明 why。
+4. **Validate**：按第 5.1 节运行 `pnpm lint`、`pnpm typecheck`、`pnpm test`、`pnpm build`、`pnpm domain:check`；未跑必须在结论中说明。
+5. **Review / Commit**：提交前看 `git diff`；高风险改动开独立 review thread，重点查领域越界、密钥泄露、RLS/JWT 风险、测试缺口和破坏性变更。
+
+推荐自审提示：
+
+```text
+Review the current diff as a strict senior engineer.
+Find serious issues only: correctness, security, domain boundary violations, API compatibility, data loss, and missing tests.
+Do not edit files unless explicitly asked.
+```
+
 ---
 
 ## 9. 工具链
