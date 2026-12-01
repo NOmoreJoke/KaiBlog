@@ -51,3 +51,6 @@ id_rsa*
 # 设计稿 handoff 包（落地完成后清理；规范源已复制到 docs/design.md）
 /blog/
 /blog-handoff.zip
+
+# 工具 hook 状态（mimosa 安全扫描插件，每会话生成）
+.mimosa/
